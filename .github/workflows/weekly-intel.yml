@@ -1,0 +1,44 @@
+name: Weekly LinkedIn Intel
+
+on:
+  schedule:
+    # Every Monday at 5am UTC (adjust for your timezone)
+    # UTC+1 (CET): 6am local | UTC+2 (CEST): 7am local
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+    # Manual trigger: Actions → Weekly LinkedIn Intel → Run workflow
+
+jobs:
+  run-intel:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        working-directory: tools/weekly-intel
+        run: npm install
+
+      - name: Run weekly intel script
+        working-directory: tools/weekly-intel
+        env:
+          APIFY_API_TOKEN: ${{ secrets.APIFY_API_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+        run: node run.mjs
+
+      - name: Commit and push output files
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add active/intel/ active/ideation/
+          git diff --staged --quiet || git commit -m "chore: weekly LinkedIn intel $(date +%Y-%m-%d)"
+          git push

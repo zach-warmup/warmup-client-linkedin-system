@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Example Creator",
+    "url": "https://linkedin.com/in/example-creator",
+    "company": "Example Co",
+    "tier": 1,
+    "why": "Top voice in [industry]. Post formats and topics they cover are high-signal benchmarks."
+  },
+  {
+    "name": "Another Creator",
+    "url": "https://linkedin.com/in/another-creator",
+    "company": "Another Co",
+    "tier": 2,
+    "why": "Secondary monitor. Good for spotting trends before they go mainstream."
+  }
+]
