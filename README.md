@@ -1,6 +1,6 @@
-# Content Intelligence System
+# LinkedIn Content Engine
 
-Automated competitive intelligence + LinkedIn content production, running on autopilot.
+Turn your team's expertise into a qualified pipeline. Every post is written in their authentic voice, grounded in what's actually moving in your market right now, and built to generate intent signals that feed your outbound system.
 
 ---
 
@@ -20,35 +20,43 @@ Add all three as GitHub secrets in your repo (Settings > Secrets and Variables >
 
 ## What this is
 
-Every Monday morning, your team opens Slack and finds a briefing:
+A complete LinkedIn revenue engine. Here's the loop:
 
-- What the top voices in your industry posted this week
-- Which topics are getting traction
-- 3-5 specific content ideas tailored to each person on your team, tied to what's actually happening in your market right now
+**Monday morning** -- the system auto-runs competitive intelligence on 10-20 top voices in your space and delivers a briefing to Slack. You know what's getting traction, what gaps exist, and exactly which angles are worth pursuing.
 
-Instead of staring at a blank screen wondering what to post, you have your week's best opportunities surfaced and ready before the workday starts.
+**Bi-weekly call** -- you open the call with 5 ready-to-go ideas per person, backed by market context. 15 minutes to pick the best ones and extract the real methodology behind each. Recorded, transcribed, done.
 
-Then, when it's time to write, one command runs the full production cycle: ideation bank → idea selection → calendar → all post drafts → Notion sync. One human checkpoint (you pick which ideas to run). Everything else is automatic.
+**Post drafts** -- one command turns those transcripts into fully-written LinkedIn posts in each person's authentic voice. Ideation bank → idea selection → calendar → all drafts → Notion sync. One human checkpoint. Everything else is automatic.
+
+**Posts go live** -- team members publish. Every post is engineered to generate intent signals: saves, DMs, profile views, connection requests from the right people.
+
+**Pipeline** -- those signals feed your outbound system (Trigify → Clay → HubSpot → Instantly/HeyReach). Qualified prospects, contextual reach-outs, meetings booked.
+
+The intel is the fuel. The post is the product. The pipeline is the outcome.
 
 ---
 
 ## What it does each week
 
+The automated intelligence layer runs every Monday and feeds everything downstream:
+
 1. **Monitors** 10-20 LinkedIn creators in your space (competitors, industry voices, adjacent experts)
-2. **Identifies** which topics are getting traction this week -- what's resonating, what's being ignored
+2. **Identifies** which topics are getting traction -- what's resonating, what's being ignored, where the gaps are
 3. **Surfaces** 3-5 content ideas per team member, grounded in your company's unique angle and differentiators
-4. **Delivers** a Monday morning briefing to Slack with the top opportunities
+4. **Delivers** a Monday morning briefing to Slack with the top opportunities and a pre-built agenda for your bi-weekly call
 5. **Appends** ideas automatically to each person's idea bank, building a growing library over time
+
+Without this layer, calls start from zero. With it, you walk in knowing exactly what to talk about.
 
 ---
 
 ## What you get
 
 **Before this system:**
-You show up to the weekly content call with nothing, try to come up with ideas on the spot, end up recycling the same 3 topics, and posts go out that feel disconnected from what's actually happening in your market.
+Posts go out inconsistently, written from scratch each time, with no connection to what's actually moving in your market. Team members sound generic. No one knows if LinkedIn is doing anything. Outbound is cold.
 
 **After:**
-You come to the call with a curated briefing in hand. You know what your competitors posted. You know what's trending. You have 5 specific angles for your next post, each one tied to a gap in what's already been covered. The call is 15 minutes instead of an hour.
+Your team members become recognized voices in your market. Prospects who've never been contacted reach out because they've seen the content. Your outbound team has warm context when they do reach out -- "I saw your post on X" -- instead of cold pitches into a void. Every month, the idea bank grows, the voice gets sharper, and the system runs faster. LinkedIn becomes a predictable source of qualified pipeline, not a guessing game.
 
 ---
 
