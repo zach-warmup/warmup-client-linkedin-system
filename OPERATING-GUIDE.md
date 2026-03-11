@@ -1,6 +1,6 @@
 # Operating Guide: LinkedIn Content Engine
 
-**For:** Mike Hurley (and any future operator)
+**For:** the operator
 **What this is:** Everything you need to run this system for a client, start to finish.
 
 This guide is structured linearly -- you can screen-share and walk through it with a new client or team member from top to bottom.
